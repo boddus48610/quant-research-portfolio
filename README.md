@@ -4,11 +4,11 @@ Four Python research notebooks covering event-driven equities, cross-asset carry
 statistical arbitrage, and momentum crash replication. All backtests enforce `.shift(1)`
 execution lags and explicit train/validation/holdout splits.
 
-## Resume Headline Projects
+## Projects
 1. **Post-Earnings Announcement Drift (PEAD)** (`project-2-pead/`) — `0.68` net Sharpe on `2022–2026` validation (dollar-neutral 12-day tranches; `0.18` on `2015–2021` train).
 2. **Cross-Asset Carry & Trend** (`project-4-cross-asset-carry-trend/`) — `0.38` net Sharpe out of sample (`2022–2026`, 5-day rebalance; `0.28` on `2012–2021` train).
 
-## Additional Research Notebooks
+## Additional Projects
 3. **Market-Neutral Equity Statistical Arbitrage** (`project-1-stat-arb/`) — `-0.18` net Sharpe on `2022–2026` holdout (`0.85` on `2016–2021` train); documents regime sensitivity and `CVXPY` (`CLARABEL`) turnover penalties.
 4. **Momentum Crash & Factor Replication** (`project-3-momentum-crash/`) — `0.23` net Sharpe on `2020–2026` holdout (`0.08` full-sample `2006–2026` across 89 cross-sector tickers).
 
