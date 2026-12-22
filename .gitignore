@@ -1,0 +1,22 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Cached data & pickles
+*.pkl
+*.parquet
+*.h5
+*.feather
+data/raw/
+
+# Secrets & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
